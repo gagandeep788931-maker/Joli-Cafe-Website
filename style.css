@@ -1,0 +1,389 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #2d2a26;
+    background: #f7f4ed;
+    line-height: 1.6;
+}
+
+
+/* Navigation */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 8%;
+
+    background: #26382b;
+    color: white;
+}
+
+nav h2 {
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+
+/* Hero */
+
+.hero {
+    min-height: 80vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 60px 20px;
+
+    background:
+        linear-gradient(
+            rgba(38, 56, 43, 0.72),
+            rgba(38, 56, 43, 0.72)
+        ),
+        url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 750px;
+    color: white;
+}
+
+.subtitle {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+
+/* Buttons */
+
+.main-button {
+    display: inline-block;
+
+    background: #c59b5f;
+    color: white;
+
+    padding: 13px 28px;
+
+    border-radius: 5px;
+
+    text-decoration: none;
+
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+}
+
+
+/* Restaurant Menu */
+
+.menu-category {
+    max-width: 1000px;
+    margin: 0 auto 70px;
+}
+
+.menu-category h3 {
+    font-size: 32px;
+    color: #26382b;
+    margin-bottom: 25px;
+}
+
+.menu-list {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+
+    padding: 20px 25px;
+
+    border-bottom: 1px solid #eee;
+
+    text-align: left;
+}
+
+.menu-item:last-child {
+    border-bottom: none;
+}
+
+.menu-item strong {
+    display: block;
+    font-size: 18px;
+}
+
+.menu-item span {
+    color: #a9824e;
+    font-weight: bold;
+    white-space: nowrap;
+    font-family: Arial, sans-serif;
+}
+
+.menu-item small {
+    display: block;
+    margin-top: 4px;
+    color: #777;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.menu-note {
+    margin: 15px auto;
+    max-width: 800px;
+    color: #666;
+    font-family: Arial, sans-serif;
+}
+
+.menu-extras {
+    max-width: 800px;
+    margin: 20px auto 0;
+    padding: 30px;
+    background: #26382b;
+    color: white;
+    border-radius: 12px;
+}
+
+.menu-extras h3 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.menu-extras p {
+    margin: 12px 0;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Menu on phones */
+
+@media (max-width: 700px) {
+
+    .menu-item {
+        padding: 18px;
+        gap: 15px;
+    }
+
+    .menu-item strong {
+        font-size: 16px;
+    }
+
+    .menu-item small {
+        font-size: 13px;
+    }
+
+    .menu-category h3 {
+        font-size: 27px;
+    }
+
+}
+
+
+.main-button:hover {
+    background: #a9824e;
+}
+
+
+/* General sections */
+
+section {
+    padding: 90px 10%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 40px;
+    margin-bottom: 45px;
+}
+
+
+/* Menu */
+
+#menu {
+    background: #f7f4ed;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    width: 270px;
+
+    background: white;
+
+    padding: 35px 25px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-family: Arial, sans-serif;
+    color: #666;
+}
+
+
+/* About */
+
+.about {
+    background: #26382b;
+    color: white;
+}
+
+.about p:not(.subtitle) {
+    max-width: 700px;
+    margin: 15px auto;
+    font-family: Arial, sans-serif;
+}
+
+.about h2 {
+    margin-bottom: 25px;
+}
+
+
+/* Opening Hours */
+
+.hours {
+    max-width: 500px;
+    margin: auto;
+}
+
+.hours p {
+    background: white;
+    margin: 12px 0;
+    padding: 18px;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Contact */
+
+.contact {
+    background: #e9e2d2;
+}
+
+.contact p {
+    margin-bottom: 20px;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #1d2b21;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Mobile */
+
+@media (max-width: 750px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 70vh;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+
+    section h2 {
+        font-size: 32px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
